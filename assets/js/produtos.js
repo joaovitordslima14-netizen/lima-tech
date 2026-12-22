@@ -44,7 +44,7 @@ window.PRODUTOS = [
     descricao:
       "Layout 75% compacto, switches mecânicos hot-swap (troque sem soldar), keycaps PBT e iluminação RGB configurável. Cabo USB-C removível.",
     variacoes: ["Switch Red (linear)", "Switch Brown (tátil)", "Switch Blue (clicky)"],
-    foto: "",
+    foto: "https://img.terabyteshop.com.br/produto/g/teclado-gamer-superframe-ribbon-rgb-switch-red-75-abnt2-hot-swap-com-fio-blackgrey_196237.jpg",
     icone: "teclado",
     prazo: "5 a 10 dias úteis",
     destaque: true,
@@ -57,7 +57,7 @@ window.PRODUTOS = [
     descricao:
       "Sensor óptico de 26.000 DPI, apenas 58 g, switches ópticos e polling de 1000 Hz. Ideal para FPS competitivo.",
     variacoes: ["Preto", "Branco"],
-    foto: "",
+    foto: "https://boletando.com/wp-content/uploads/2026/02/mouse-gamer-redragon-neva-pro-wireless-preto-ultraleve-54g-paw3395-26000-dpi-preto-1771118075822-866x1024.webp",
     icone: "mouse",
     prazo: "5 a 10 dias úteis",
     destaque: true,
@@ -70,7 +70,7 @@ window.PRODUTOS = [
     descricao:
       "Drivers de 50 mm, som surround 7.1 virtual, microfone removível com cancelamento de ruído e almofadas de memory foam.",
     variacoes: ["Preto", "Preto/Ciano"],
-    foto: "",
+    foto: "https://down-br.img.susercontent.com/file/d6652858cfc7a46a1b2d1124017188a2",
     icone: "headset",
     prazo: "5 a 10 dias úteis",
     destaque: true,
@@ -83,7 +83,7 @@ window.PRODUTOS = [
     descricao:
       "Superfície de tecido de alta precisão, base emborrachada antiderrapante e bordas costuradas. Cobre teclado e mouse.",
     variacoes: ["Preto liso", "Preto com logo"],
-    foto: "",
+    foto: "https://m.media-amazon.com/images/I/614v80hWGzL._AC_UL960_FMwebp_QL65_.jpg",
     icone: "mousepad",
     prazo: "5 a 10 dias úteis",
   },
@@ -95,7 +95,7 @@ window.PRODUTOS = [
     descricao:
       "Base estável com iluminação RGB, 2 portas USB e saída de áudio. Organiza o setup e carrega o celular.",
     variacoes: ["Preto"],
-    foto: "",
+    foto: "https://down-br.img.susercontent.com/file/sg-11134201-7rdyq-lzail9uf6do7b3",
     icone: "suporte",
     prazo: "5 a 10 dias úteis",
   },
@@ -107,7 +107,7 @@ window.PRODUTOS = [
     descricao:
       "Alumínio dobrável com 6 níveis de altura, compatível com notebooks de 10\" a 17\". Melhora a postura e a ventilação.",
     variacoes: ["Cinza espacial", "Prata"],
-    foto: "",
+    foto: "https://http2.mlstatic.com/D_Q_NP_2X_722911-MLB47428694761_092021-E-suporte-de-notebook-articulado-aluminio-dobravel-ergonomico.webp",
     icone: "notebook",
     prazo: "5 a 10 dias úteis",
   },
@@ -119,7 +119,7 @@ window.PRODUTOS = [
     descricao:
       "Barra de luz LED com temperatura de cor ajustável (quente a fria), controle remoto e alimentação USB. Sem reflexo na tela.",
     variacoes: ["40 cm", "50 cm"],
-    foto: "",
+    foto: "https://http2.mlstatic.com/D_NQ_NP_932563-MLA105176868561_012026-O.webp",
     icone: "luminaria",
     prazo: "5 a 10 dias úteis",
   },
@@ -131,7 +131,7 @@ window.PRODUTOS = [
     descricao:
       "HDMI 4K, 2× USB 3.0, leitor SD/microSD e carregamento PD de 100 W. Corpo em alumínio.",
     variacoes: ["Cinza espacial"],
-    foto: "",
+    foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lvkmx6n4077318",
     icone: "hub",
     prazo: "5 a 10 dias úteis",
   },
@@ -143,7 +143,7 @@ window.PRODUTOS = [
     descricao:
       "Tecnologia GaN: pequeno, esquenta menos e carrega notebook, celular e fone ao mesmo tempo. Cabo USB-C incluso.",
     variacoes: ["Preto", "Branco"],
-    foto: "",
+    foto: "https://images.kabum.com.br/produtos/fotos/sync_mirakl/874421/xlarge/Carregador-Turbo-65w-Gan-Ec-21-Power-Preto-Intelbras_1787860425.jpg",
     icone: "carregador",
     prazo: "5 a 10 dias úteis",
   },
@@ -155,7 +155,7 @@ window.PRODUTOS = [
     descricao:
       "Bluetooth 5.3, até 30 h de bateria com o estojo, microfone para chamadas e resistência a respingos (IPX5).",
     variacoes: ["Preto", "Branco"],
-    foto: "",
+    foto: "https://down-br.img.susercontent.com/file/sg-11134201-7rbmg-llxhwvs6hd7ndc",
     icone: "fone",
     prazo: "5 a 10 dias úteis",
   },
@@ -167,7 +167,7 @@ window.PRODUTOS = [
     descricao:
       "Conexão Bluetooth e dongle 2.4 GHz, gatilhos analógicos, vibração dupla e bateria recarregável via USB-C.",
     variacoes: ["Preto", "Branco", "Transparente"],
-    foto: "",
+    foto: "https://down-br.img.susercontent.com/file/sg-11134201-7rdyu-lzzhb1zstpwi91",
     icone: "controle",
     prazo: "5 a 10 dias úteis",
   },
@@ -179,7 +179,7 @@ window.PRODUTOS = [
     descricao:
       "20.000 mAh com carga rápida de 22,5 W, display de bateria e duas saídas para carregar dois aparelhos.",
     variacoes: ["Preto"],
-    foto: "",
+    foto: "https://http2.mlstatic.com/D_Q_NP_2X_834457-MLA94920235584_102025-V.jpeg",
     icone: "powerbank",
     prazo: "5 a 10 dias úteis",
   },
