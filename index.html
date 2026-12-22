@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIMA Tech — Eletrônicos e Gamer</title>
+<meta name="description" content="Periféricos e eletrônicos gamer com 5% off no Pix, entrega estimada para todo o Brasil e atendimento no WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f14'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='bold' fill='%2322d3ee' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="rgb-line" aria-hidden="true"></div>
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="./">LIMA<span>Tech</span></a>
+    <div class="search">
+      <input id="busca" type="search" placeholder="Buscar teclado, mouse, headset..." aria-label="Buscar produtos">
+    </div>
+    <button class="cart-btn" id="cart-btn" aria-label="Abrir sacola">
+      Sacola
+      <span class="cart-count" id="cart-count" style="display:none">0</span>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Seu setup no <em>próximo nível</em>,<br>sem pagar caro</h1>
+    <p>Periféricos e eletrônicos gamer selecionados, com preço justo no Pix e atendimento direto no WhatsApp.</p>
+    <div class="badges">
+      <span class="badge"><strong>5% off</strong> no Pix</span>
+      <span class="badge">Entrega estimada p/ todo o Brasil</span>
+      <span class="badge">Garantia e troca</span>
+      <span class="badge">Atendimento no WhatsApp</span>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <nav class="cats" id="cats" aria-label="Categorias"></nav>
+    <select class="sort" id="ordem" aria-label="Ordenar produtos">
+      <option value="relevancia">Mais relevantes</option>
+      <option value="menor">Menor preço</option>
+      <option value="maior">Maior preço</option>
+    </select>
+  </div>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+
+  <section class="info">
+    <article class="info-card">
+      <h2>Como funciona a entrega</h2>
+      <p>Você faz o pedido pelo site, confirma e paga via Pix no WhatsApp, e a gente despacha com fornecedor nacional direto para o seu endereço. O prazo estimado de cada produto aparece na página dele e o rastreio é enviado no seu WhatsApp assim que o pedido sai.</p>
+    </article>
+    <article class="info-card">
+      <h2>Trocas e garantia</h2>
+      <p>Produto com defeito ou diferente do anunciado: fale com a gente no WhatsApp em até 7 dias corridos após o recebimento para troca ou reembolso, conforme o Código de Defesa do Consumidor. A garantia de cada item segue a política do fabricante/fornecedor, informada na confirmação do pedido.</p>
+    </article>
+    <article class="info-card">
+      <h2>Fale com a loja</h2>
+      <p>Dúvida sobre compatibilidade, prazo ou pagamento? Chama no WhatsApp
+      <a href="https://wa.me/5551991591976" target="_blank" rel="noopener">(51) 99159-1976</a>
+      que a gente responde em horário comercial. Pagamento somente via Pix, confirmado na conversa — nunca pague para outro número.</p>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>LIMA Tech</strong> — eletrônicos e gamer · Pedidos e suporte pelo WhatsApp (51) 99159-1976</p>
+    <p>Preços e prazos podem mudar sem aviso prévio. Frete exibido no checkout é uma estimativa por região.</p>
+  </div>
+</footer>
+<div class="rgb-line" aria-hidden="true"></div>
+
+<!-- Modal do produto -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Detalhes do produto">
+  <div class="modal" id="modal"></div>
+</div>
+
+<!-- Sacola + checkout -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Sacola e checkout">
+  <div class="drawer-head">
+    <h2>Sua sacola</h2>
+    <button class="modal-close" id="drawer-close" aria-label="Fechar sacola">✕</button>
+  </div>
+  <div class="drawer-body">
+    <div id="cart-items"></div>
+    <h2 style="font-family:var(--font-display);font-size:1.05rem;margin:20px 0 12px">Entrega</h2>
+    <div class="field">
+      <label for="nome">Nome completo</label>
+      <input id="nome" type="text" autocomplete="name" placeholder="Seu nome">
+    </div>
+    <div class="field">
+      <label for="whats">Seu WhatsApp (com DDD)</label>
+      <input id="whats" type="tel" autocomplete="tel" placeholder="(51) 99999-9999">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="cep">CEP</label>
+        <input id="cep" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="94000-000" maxlength="9">
+      </div>
+      <div class="field">
+        <label for="uf">UF</label>
+        <input id="uf" type="text" maxlength="2" placeholder="RS" style="text-transform:uppercase">
+      </div>
+    </div>
+    <div class="field">
+      <label for="endereco">Endereço (rua, número, complemento, bairro)</label>
+      <textarea id="endereco" rows="2" autocomplete="street-address" placeholder="Rua Exemplo, 123, apto 45 — Centro"></textarea>
+    </div>
+    <div class="field">
+      <label for="cidade">Cidade</label>
+      <input id="cidade" type="text" autocomplete="address-level2" placeholder="Gravataí">
+    </div>
+  </div>
+  <div class="summary" id="summary"></div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/js/produtos.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

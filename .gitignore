@@ -1,0 +1,13 @@
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Nunca versionar segredos nem dados do dono
+.env
+.env.*
+*.key
+*.pem
+custos*.json
+fornecedores*.json
