@@ -294,7 +294,7 @@ window.PRODUTOS = [
     descricao:
       "Capture vídeo de console, câmera ou notebook pelo USB para lives, gravações e reuniões. Entrada HDMI com suporte a sinal 4K e captura em 1080p.",
     variacoes: ["Padrão"],
-    foto: "https://down-br.img.susercontent.com/file/br-11134201-7r98o-m4b26jry8c7gce.webp",
+    foto: "https://ae04.alicdn.com/kf/Hc69dd757293f4d06b83ba91614aa1756L.jpg",
     icone: "hub",
     prazo: "5 a 12 dias úteis",
   },
@@ -306,7 +306,7 @@ window.PRODUTOS = [
     descricao:
       "Microfone condensador com tripé de mesa para lives, podcast, gravações e reuniões no PC. Conexão USB/P2, pronto para usar no setup.",
     variacoes: ["Padrão"],
-    foto: "https://down-br.img.susercontent.com/file/sg-11134201-7ra0k-mcnm7faj8h9w4b.webp",
+    foto: "https://cdn.shopify.com/s/files/1/0104/7881/3239/products/cde4cd27f97ee34b5f13495e88a4b2d7.jpg?v=1600600041",
     icone: "fone",
     prazo: "5 a 12 dias úteis",
     destaque: true,
@@ -319,7 +319,7 @@ window.PRODUTOS = [
     descricao:
       "Webcam Full HD 1080p com microfone embutido para PC e notebook. Ideal para reuniões, aulas, lives e chamadas de vídeo.",
     variacoes: ["Padrão"],
-    foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m2n9g0x1g8z5b0.webp",
+    foto: "https://down-br.img.susercontent.com/file/sg-11134201-7rbna-llf9iubxruwkb2",
     icone: "notebook",
     prazo: "5 a 12 dias úteis",
   },
@@ -331,7 +331,7 @@ window.PRODUTOS = [
     descricao:
       "Relógio digital de mesa preto com display LED colorido, perfeito para setup e cabeceira. Pilhas AAA não inclusas.",
     variacoes: ["Preto"],
-    foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m4y1c3d4m0a1f3.webp",
+    foto: "https://down-br.img.susercontent.com/file/sg-11134201-7ra0p-m581k9qk7d8g99",
     icone: "luminaria",
     prazo: "5 a 12 dias úteis",
   },
@@ -343,7 +343,7 @@ window.PRODUTOS = [
     descricao:
       "Ligue celular, tablet ou notebook com USB-C na TV ou monitor via HDMI, com suporte a imagem 4K. Ótimo para filmes, apresentações e jogos na tela grande.",
     variacoes: ["Padrão"],
-    foto: "https://down-br.img.susercontent.com/file/sg-11134201-824h5-md2sz9e1y1dbe2.webp",
+    foto: "https://chiptrades.in/wp-content/uploads/2026/07/404-1.jpg",
     icone: "hub",
     prazo: "5 a 12 dias úteis",
   },
@@ -355,7 +355,7 @@ window.PRODUTOS = [
     descricao:
       "Mini aspirador recarregável via USB para limpar mesa, teclado e cantinhos do setup sem fio e sem sujeira.",
     variacoes: ["Padrão"],
-    foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lx6j3c6v3r8v2b.webp",
+    foto: "https://media.adeo.com/mkp/3660caa1c011feb1fa9e29b2eadfdbf4/media.jpg",
     icone: "hub",
     prazo: "5 a 12 dias úteis",
   },
