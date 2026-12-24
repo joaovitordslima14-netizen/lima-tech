@@ -284,4 +284,91 @@ window.PRODUTOS = [
     icone: "powerbank",
     prazo: "5 a 12 dias úteis",
   },
+
+  // --- Lançados em 2026-12-24 via marketplace (aprovados pelo dono; custo/link fora daqui) ---
+  {
+    id: 21,
+    nome: "Placa de Captura HDMI USB 4K/1080p",
+    categoria: "Eletrônicos",
+    preco: 44.9,
+    descricao:
+      "Capture vídeo de console, câmera ou notebook pelo USB para lives, gravações e reuniões. Entrada HDMI com suporte a sinal 4K e captura em 1080p.",
+    variacoes: ["Padrão"],
+    foto: "https://down-br.img.susercontent.com/file/br-11134201-7r98o-m4b26jry8c7gce.webp",
+    icone: "hub",
+    prazo: "5 a 12 dias úteis",
+  },
+  {
+    id: 22,
+    nome: "Microfone Condensador USB/P2 com Tripé",
+    categoria: "Áudio",
+    preco: 69.9,
+    descricao:
+      "Microfone condensador com tripé de mesa para lives, podcast, gravações e reuniões no PC. Conexão USB/P2, pronto para usar no setup.",
+    variacoes: ["Padrão"],
+    foto: "https://down-br.img.susercontent.com/file/sg-11134201-7ra0k-mcnm7faj8h9w4b.webp",
+    icone: "fone",
+    prazo: "5 a 12 dias úteis",
+    destaque: true,
+  },
+  {
+    id: 23,
+    nome: "Webcam Full HD 1080p com Microfone",
+    categoria: "Periféricos",
+    preco: 47.9,
+    descricao:
+      "Webcam Full HD 1080p com microfone embutido para PC e notebook. Ideal para reuniões, aulas, lives e chamadas de vídeo.",
+    variacoes: ["Padrão"],
+    foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m2n9g0x1g8z5b0.webp",
+    icone: "notebook",
+    prazo: "5 a 12 dias úteis",
+  },
+  {
+    id: 24,
+    nome: "Relógio Despertador Digital de Mesa LED Colorido",
+    categoria: "Setup",
+    preco: 47.9,
+    descricao:
+      "Relógio digital de mesa preto com display LED colorido, perfeito para setup e cabeceira. Pilhas AAA não inclusas.",
+    variacoes: ["Preto"],
+    foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m4y1c3d4m0a1f3.webp",
+    icone: "luminaria",
+    prazo: "5 a 12 dias úteis",
+  },
+  {
+    id: 25,
+    nome: "Adaptador USB-C para HDMI 4K",
+    categoria: "Eletrônicos",
+    preco: 49.9,
+    descricao:
+      "Ligue celular, tablet ou notebook com USB-C na TV ou monitor via HDMI, com suporte a imagem 4K. Ótimo para filmes, apresentações e jogos na tela grande.",
+    variacoes: ["Padrão"],
+    foto: "https://down-br.img.susercontent.com/file/sg-11134201-824h5-md2sz9e1y1dbe2.webp",
+    icone: "hub",
+    prazo: "5 a 12 dias úteis",
+  },
+  {
+    id: 26,
+    nome: "Mini Aspirador de Mesa USB Recarregável",
+    categoria: "Setup",
+    preco: 52.9,
+    descricao:
+      "Mini aspirador recarregável via USB para limpar mesa, teclado e cantinhos do setup sem fio e sem sujeira.",
+    variacoes: ["Padrão"],
+    foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lx6j3c6v3r8v2b.webp",
+    icone: "hub",
+    prazo: "5 a 12 dias úteis",
+  },
+  {
+    id: 27,
+    nome: "Apoio de Pulso Ergonômico para Teclado",
+    categoria: "Periféricos",
+    preco: 37.9,
+    descricao:
+      "Apoio de pulso em espuma de 46,5 × 10,5 cm para digitar e jogar com mais conforto, reduzindo a pressão nos pulsos durante o uso do teclado.",
+    variacoes: ["Padrão"],
+    foto: "https://img-edg.joomcdn.net/dca29525621646028f2c43d5504fea6bf83d755a_original.jpeg",
+    icone: "teclado",
+    prazo: "5 a 12 dias úteis",
+  },
 ];
